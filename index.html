@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Un heladito contigo 🍦</title>
+
+  <!-- Fuente cute -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(#c7f0d8, #fef6c9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: #fffaf0;
+      padding: 40px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      max-width: 350px;
+    }
+
+    h1 {
+      color: #7aa874;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 30px;
+      font-size: 18px;
+    }
+
+    .buttons {
+      position: relative;
+      height: 120px;
+    }
+
+    button {
+      font-family: 'Nunito', sans-serif;
+      font-size: 16px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    #yesBtn {
+      background: #ffb6c1;
+      color: #fff;
+    }
+
+    #yesBtn:hover {
+      background: #ff8fa3;
+      transform: scale(1.1);
+    }
+
+    #noBtn {
+      background: #c3e5ae;
+      color: #4d774e;
+      position: absolute;
+      left: 50%;
+      top: 60px;
+      transform: translateX(-50%);
+    }
+
+    .result {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #ff7a7a;
+      display: none;
+    }
+
+    .emoji {
+      font-size: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Música de fondo -->
+  <audio autoplay loop>
+    <!-- Coloca aquí tu música cute libre de derechos -->
+    <!-- Ejemplo: <source src="musica-cute.mp3" type="audio/mpeg�🍦</div>
+    <h1>Oye…</h1>
+    <p>
+      ¿Te gustaría ir por<br>
+      <strong>un heladito conmigo?</strong>
+    </p>
+
+    <div class="buttons">
+      <button id="yesBtn">¡Síiiii! 💕</button>
+      <button id="noBtn">No 🙈</button>
+    </div>
+
+    <div class="result" id="result">
+      ¡Sabía que dirías que sí! 💖✨<br>
+      Heladitos incoming 🍦🍦
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const result = document.getElementById("result");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 80 - 40;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    noBtn.addEventListener("click", () => {
+      noBtn.innerText = "Bueno… sí 🥹";
+    });
+
+    yesBtn.addEventListener("click", () => {
+      result.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
