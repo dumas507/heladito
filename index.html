@@ -108,25 +108,38 @@
     </div>
   </div>
 
-  <script>
-    const noBtn = document.getElementById("noBtn");
-    const yesBtn = document.getElementById("yesBtn");
-    const result = document.getElementById("result");
+ <script>
+  const noBtn = document.getElementById("noBtn");
+  const yesBtn = document.getElementById("yesBtn");
+  const result = document.getElementById("result");
 
-    noBtn.addEventListener("mouseover", () => {
-      const x = Math.random() * 200 - 100;
-      const y = Math.random() * 80 - 40;
-      noBtn.style.transform = `translate(${x}px, ${y}px)`;
-    });
+  function moveButton() {
+    const maxX = 250;
+    const maxY = 120;
 
-    noBtn.addEventListener("click", () => {
-      noBtn.innerText = "Bueno… sí 🥹";
-    });
+    const x = Math.random() * maxX * 2 - maxX;
+    const y = Math.random() * maxY * 2 - maxY;
 
-    yesBtn.addEventListener("click", () => {
-      result.style.display = "block";
-    });
-  </script>
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+  }
+
+  // Huye apenas lo miras
+  noBtn.addEventListener("mouseenter", moveButton);
+
+  // Huye también si intentas tocarlo
+  noBtn.addEventListener("mousedown", moveButton);
+
+  // Backup por si logran clickearlo milagrosamente
+  noBtn.addEventListener("click", () => {
+    noBtn.innerText = "Sí 😳";
+    noBtn.style.background = "#ffb6c1";
+    noBtn.style.color = "white";
+  });
+
+  yesBtn.addEventListener("click", () => {
+    result.style.display = "block";
+  });
+</script>
 
 </body>
 </html>
